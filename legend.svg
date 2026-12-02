@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="150" viewBox="0 0 888 150">
+  <title>HCL legend — rgb(56,81,146) → rgb(220,191,27)</title>
+  <rect x="0"   y="0" width="178" height="105" fill="rgb(56,81,146)"/>
+  <rect x="178" y="0" width="177" height="105" fill="rgb(152,82,159)"/>
+  <rect x="355" y="0" width="178" height="105" fill="rgb(223,86,130)"/>
+  <rect x="533" y="0" width="177" height="105" fill="rgb(249,128,77)"/>
+  <rect x="710" y="0" width="178" height="105" fill="rgb(220,191,27)"/>
+  <text x="444" y="131" font-family="DejaVu Sans, sans-serif" font-size="17" fill="rgb(43,43,43)" text-anchor="middle">hue 4.9513°    chroma 57.2204</text>
+</svg>
